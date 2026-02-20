@@ -1,0 +1,276 @@
+# =============================================================================
+# Python
+# =============================================================================
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# Translations
+*.mo
+*.pot
+
+# Django stuff:
+*.log
+local_settings.py
+db.sqlite3
+
+# Flask stuff:
+instance/
+.webassets-cache
+
+# Scrapy stuff:
+.scrapy
+
+# Sphinx documentation
+docs/_build/
+
+# PyBuilder
+target/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# pyenv
+.python-version
+
+# celery beat schedule file
+celerybeat-schedule
+
+# SageMath parsed files
+*.sage.py
+
+# =============================================================================
+# Environments
+# =============================================================================
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# =============================================================================
+# IDE & Editors
+# =============================================================================
+# VS Code
+.vscode/
+*.code-workspace
+
+# PyCharm
+.idea/
+
+# Spyder project settings
+.spyderproject
+.spyproject
+
+# Rope project settings
+.ropeproject
+
+# =============================================================================
+# Node.js & Frontend
+# =============================================================================
+# Dependencies
+frontend/node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build outputs
+frontend/.next/
+frontend/out/
+frontend/build/
+frontend/.cache/
+frontend/.temp/
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory used by tools like istanbul
+coverage/
+*.lcov
+
+# nyc test coverage
+.nyc_output
+
+# =============================================================================
+# OS Generated Files
+# =============================================================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# =============================================================================
+# Temporary Files
+# =============================================================================
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+*.bak
+*.backup
+
+# =============================================================================
+# Logs & Debug
+# =============================================================================
+logs/
+*.log
+debug.log
+error.log
+access.log
+
+# =============================================================================
+# Local Configuration
+# =============================================================================
+*.local.yaml
+*.local.yml
+*.local.json
+config.local.*
+
+# =============================================================================
+# Output Directories
+# =============================================================================
+performance_scans/
+scans/
+output/
+reports/
+performance_reports/
+backend/performance_reports/
+artifacts/
+results/
+data/
+
+# =============================================================================
+# Build Artifacts
+# =============================================================================
+*.egg-info/
+lowcode_performance_scanner.egg-info/
+website_performance_scanner.egg-info/
+
+# =============================================================================
+# Security & Sensitive Data
+# =============================================================================
+# Private keys and certificates
+*.pem
+*.key
+*.p12
+*.crt
+*.pfx
+
+# Browser profiles and data
+*.crx
+browser-profiles/
+chrome-user-data/
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# =============================================================================
+# Generated Reports & Traces
+# =============================================================================
+# Generated HTML reports
+*.html
+!*.html.template
+!*.html.example
+
+# Chromium Trace Event files
+*.trace
+*.json.trace
+
+# Performance traces
+*.profile
+*.cpuprofile
+
+# =============================================================================
+# MyPy & Type Checking
+# =============================================================================
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+
+# =============================================================================
+# Docker
+# =============================================================================
+.dockerignore.local
+
+# =============================================================================
+# Additional Project Specific
+# =============================================================================
+# Test outputs
+test-results/
+test-reports/
+
+# Documentation build
+docs/build/
+site/
+
+# Backup files
+*.orig
+*.rej
+
+# Editor backup
+*~
+.#*
+\#*#
+.*.swp
+.*.swo
+
+# Local development
+.local/
+dev/
+tmp/
