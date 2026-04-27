@@ -30,7 +30,7 @@ jsonschema>=4.19.0
 
 # CLI and User Interface
 click>=8.1.0
-rich>=13.0.0
+rich>=15.0.0
 
 # Logging and Monitoring
 structlog>=23.0.0
